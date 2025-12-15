@@ -1,0 +1,12 @@
+{
+    "popup": {
+        "enabled": false,
+        "duration": 10,
+        "imageUrl": "https://www.tameryetim.com/cmr/yonet/resim.jpg",
+        "linkUrl": "https://www.google.com"
+    },
+    "features": {
+        "shopEnabled": true,
+        "customDataEnabled": true
+    }
+}
